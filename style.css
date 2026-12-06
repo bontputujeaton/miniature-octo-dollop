@@ -1,3 +1,9 @@
+body {
+
+    background-color: black;
+    
+}
+
 h1{
 
 color: aqua;
@@ -9,4 +15,22 @@ p{
 
 color: aquamarine;
 font-size: 15px;
+}
+
+b{
+
+    color: darkmagenta;
+    font-size: 50px;
+}
+
+img {
+
+    border: fuchsia;
+    border-radius: 5;
+    border-top-style: ridge;
+    border-left-style: groove;
+    border-right-style: groove;
+    border-bottom-style: groove;
+    border-color: antiquewhite;
+
 }
